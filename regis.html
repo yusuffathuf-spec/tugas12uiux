@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seminar Fathur - Registrasi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #bdb4d0;
+            font-family: Arial, sans-serif;
+        }
+        .breadcrumb {
+            background-color: transparent;
+            padding: 1rem 0;
+            font-size: 0.9rem;
+        }
+        .breadcrumb-item a {
+            color: #0d6efd;
+            text-decoration: none;
+        }
+        .page-title {
+            color: #f2f4f6;
+            font-size: 1.75rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+        }
+        .form-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 5px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        .form-section-title {
+            background-color: #e9ecef;
+            padding: 0.75rem 1rem;
+            margin: -2rem -2rem 1.5rem -2rem;
+            border-radius: 5px 5px 0 0;
+            font-weight: 600;
+            color: #333;
+        }
+        .form-label {
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        .btn-register {
+            background-color: #6c757d;
+            color: white;
+            padding: 0.5rem 2rem;
+            border: none;
+            border-radius: 5px;
+        }
+        .btn-register:hover {
+            background-color: #5a6268;
+        }
+        .caption-text {
+            text-align: center;
+            margin-top: 1rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Registrasi</a></li>
+            </ol>
+        </nav>
+
+        <h1 class="page-title">Seminar Fathur</h1>
+
+        <div class="form-section">
+            <div class="form-section-title">Registrasi Seminar / Workshop</div>
+            
+            <form id="registrationForm">
+                <div class="row mb-3">
+                    <label class="col-sm-3 col-form-label">Nama Lengkap</label>
+                    <div class="col-sm-6">
+                        <input type="text" class="form-control" name="namaLengkap" required>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <label class="col-sm-3 col-form-label">Tempat Lahir</label>
+                    <div class="col-sm-6">
+                        <input type="text" class="form-control" name="tempatLahir" required>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <label class="col-sm-3 col-form-label">Tanggal, Lahir</label>
+                    <div class="col-sm-4">
+                        <div class="input-group">
+                            <input type="date" class="form-control" name="tanggalLahir" required>
+                            <button class="btn btn-outline-secondary" type="button">
+                                <i class="bi bi-calendar"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <label class="col-sm-3 col-form-label">Gender</label>
+                    <div class="col-sm-6">
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="lakiLaki" value="Laki-Laki" checked>
+                            <label class="form-check-label" for="lakiLaki">Laki-Laki</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="perempuan" value="Perempuan">
+                            <label class="form-check-label" for="perempuan">Perempuan</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <label class="col-sm-3 col-form-label">Email</label>
+                    <div class="col-sm-6">
+                        <input type="email" class="form-control" name="email" required>
+                    </div>
+                </div>
+
+                <div class="row mb-4">
+                    <label class="col-sm-3 col-form-label">Status Peserta</label>
+                    <div class="col-sm-4">
+                        <select class="form-select" name="statusPeserta" required>
+                            <option value="" selected>Select</option>
+                            <option value="mahasiswa">Mahasiswa</option>
+                            <option value="umum">Umum</option>
+                            <option value="dosen">Dosen</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-sm-3"></div>
+                    <div class="col-sm-6">
+                        <button type="submit" class="btn btn-register">Daftar</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div class="caption-text">
+            Gambar: Halaman Form Registrasi Seminar esem.com
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Pendaftaran berhasil! Data Anda telah tersimpan.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
